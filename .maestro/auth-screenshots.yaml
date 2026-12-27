@@ -1,0 +1,14 @@
+appId: com.synclifters.app
+name: Auth screenshots
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Welcome"
+    timeout: 60000
+- takeScreenshot: screenshots/01-sign-in
+- tapOn: "Forgot Password?"
+- extendedWaitUntil:
+    visible: "Send Reset Link"
+    timeout: 30000
+- takeScreenshot: screenshots/02-forgot-password
