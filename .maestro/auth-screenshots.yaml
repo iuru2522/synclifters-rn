@@ -4,16 +4,11 @@ name: Auth screenshots
 - launchApp:
     clearState: true
 - extendedWaitUntil:
-    visible: "Full Name"
-    timeout: 60000
-- takeScreenshot: screenshots/01-sign-up
-- tapOn: "Log In"
-- extendedWaitUntil:
     visible: "Welcome"
-    timeout: 30000
-- takeScreenshot: screenshots/02-sign-in
+    timeout: 60000
+- takeScreenshot: screenshots/01-sign-in
 - tapOn: "Forgot Password?"
 - extendedWaitUntil:
     visible: "Send Reset Link"
     timeout: 30000
-- takeScreenshot: screenshots/03-forgot-password
+- takeScreenshot: screenshots/02-forgot-password
